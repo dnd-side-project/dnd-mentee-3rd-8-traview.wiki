@@ -8,4 +8,4 @@
 
 ## 주차 별 문서
 
-[1주차](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-8-docs/wiki/1%EC%A3%BC%EC%B0%A8)
+- [1주차](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-8-docs/wiki/1%EC%A3%BC%EC%B0%A8)
