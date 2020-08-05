@@ -6,6 +6,9 @@
 4. 기능 추가(Add), 수정(Update), 제거(Remove)의 명령조 사용
 
 Example
+
 `Update banner image`
+
 `Remove deprecated methods`
+
 `Add login page`
