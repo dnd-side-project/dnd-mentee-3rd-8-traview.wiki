@@ -7,8 +7,8 @@
 
 Example
 
-`Update banner image`
-
-`Remove deprecated methods`
-
-`Add login page`
+```
+Update banner image
+Remove deprecated methods
+Add login page
+```
