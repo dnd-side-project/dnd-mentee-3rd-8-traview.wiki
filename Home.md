@@ -13,7 +13,7 @@
 - [3주차](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-8-traview/wiki/3%EC%A3%BC%EC%B0%A8)
 
 ## Rule
-- [코딩 컨벤션]()
-- [코드 포멧팅 플러그인]()
-- [Git 브랜치 전략]()
-- [Git Commit 컨벤션]()
+- [코딩 컨벤션](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-8-traview/wiki/Rule)
+- [코드 포멧팅 플러그인](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-8-traview/wiki/Rule)
+- [Git 브랜치 전략](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-8-traview/wiki/Rule)
+- [Git Commit 컨벤션](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-8-traview/wiki/Rule)
