@@ -1,7 +1,6 @@
 
 
 ## 코딩 컨벤션
-
 ### Client
 1. 문장의 종료 - 세미콜론(;) 사용
 2. 변수 명명 규칙 - 카멜 케이스 사용
@@ -10,14 +9,15 @@
 
 
 ## 코드 포멧팅 플러그인
-
 ### Client
 - Prettier를 사용
+
 
 ## Git 브랜치 전략
 - master branch: 완성된 제품의 브랜치
 - develop branch: 제품 개발 브랜치
 - feature branch: 기능을 개발하는 브랜치(develop에서 분기)
+
 
 ## Git 커밋 메시지 컨벤션
 
