@@ -15,6 +15,9 @@
 - Prettier를 사용
 
 ## Git 브랜치 전략
+- master branch: 완성된 제품의 브랜치
+- develop branch: 제품 개발 브랜치
+- feature branch: 기능을 개발하는 브랜치(develop에서 분기)
 
 ## Git 커밋 메시지 컨벤션
 
