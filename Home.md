@@ -11,7 +11,7 @@
 - [1주차](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-8-docs/wiki/1%EC%A3%BC%EC%B0%A8)
 - [2주차](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-8-repo/wiki/2%EC%A3%BC%EC%B0%A8)
 - [3주차](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-8-traview/wiki/3%EC%A3%BC%EC%B0%A8)
-- [4주차]()
+- [4주차](https://www.notion.so/Traview-4-fa714484e8e9420aae67d2ea9ac23d9e)
 
 ## 개발 규칙
 - [코딩 컨벤션](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-8-traview/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99#%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
